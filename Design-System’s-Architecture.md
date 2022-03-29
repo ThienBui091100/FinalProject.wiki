@@ -14,3 +14,17 @@
 ⮚ An admin can to change sensitive information (e.g. delete, update a product, ban customers, etc).
 
 ⮚ Aside from managing products, categories, orders, etc. an admin can also view reports on products, revenue, orders, order status and customers.
+
+UseCase Diagram:
+![image](https://user-images.githubusercontent.com/86742758/160546859-0d4429d0-e988-4a2c-bce0-5a8d32483d59.png)
+
+![image](https://user-images.githubusercontent.com/86742758/160546906-e59f3aee-6cbd-41c4-bf0a-e491bb1961db.png)
+
+![image](https://user-images.githubusercontent.com/86742758/160546962-637297e1-de39-49d2-8d83-b73e8fb08f48.png)
+
+Logical ERD:
+![image](https://user-images.githubusercontent.com/86742758/160547014-835548bb-a1aa-4c06-ba16-d516bdd1b16d.png)
+
+
+
+
